@@ -1,27 +1,23 @@
 ## Hi there 👋
+### Resumo do Perfil
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=XoaoFitor&theme=github_dark)
 
-<!--
-**XoaoFitor/XoaoFitor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Tecnologias que uso
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Numpy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=amazon-dynamodb&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 ### Detalhes
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=XoaoFitor&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
-
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=XoaoFitor&theme=github_dark" />
 
 ### Linguagens utilizadas
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=XoaoFitor&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=XoaoFitor&theme=github_dark" />
 
 ### Contatos
 
